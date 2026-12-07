@@ -1,0 +1,39 @@
+{
+  "source_document_audit": {
+    "train": {
+      "total_source_rows": 1801350,
+      "top_level_headers": 29444,
+      "selected_article_titles": 649,
+      "unresolved_selected_rows": 0,
+      "fraction_windows_crossing_articles": 0.708984375
+    },
+    "validation": {
+      "total_source_rows": 3760,
+      "top_level_headers": 60,
+      "selected_article_titles": 39,
+      "unresolved_selected_rows": 0,
+      "fraction_windows_crossing_articles": 0.71875
+    },
+    "test": {
+      "total_source_rows": 4358,
+      "top_level_headers": 62,
+      "selected_article_titles": 40,
+      "unresolved_selected_rows": 0,
+      "fraction_windows_crossing_articles": 0.734375
+    }
+  },
+  "source_document_overlaps": {
+    "train/validation": {
+      "selected_normalized_titles": 0,
+      "selected_exact_normalized_rows_at_least_100_chars": 0
+    },
+    "train/test": {
+      "selected_normalized_titles": 0,
+      "selected_exact_normalized_rows_at_least_100_chars": 0
+    },
+    "validation/test": {
+      "selected_normalized_titles": 0,
+      "selected_exact_normalized_rows_at_least_100_chars": 0
+    }
+  }
+}

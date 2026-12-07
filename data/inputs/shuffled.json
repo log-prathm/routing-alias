@@ -1,0 +1,45 @@
+{
+  "training_scale": {
+    "6": 0.09735122950449662,
+    "8": 0.09205036231670187
+  },
+  "sha256": {
+    "train_layer6.npy": "acfb0cceae55a72193646137ccc096a6fab3455f17589d0cdac046ff3b6723e2",
+    "train_layer8.npy": "11a10f81ee60752f05d2a74aa34c7aca0b07f4f4eac8f6b0220794be2fb3a334",
+    "validation_layer6.npy": "4d56156fcc65a51617efdef7878a1777061bf8cd72c88d171e6bdaa663aebd9b",
+    "validation_layer8.npy": "06b5f8b5ea0cecd627d0cbf6daeb7f480305aceab8335d72be1255a1e58947e3",
+    "test_layer6.npy": "4cf467bb1c8182adf8bd6402f56f308fb15bbdda91600ae01889cbff73e90e92",
+    "test_layer8.npy": "b05c88b522010c3fb63cf00452913d631016c43d9c56e824ac87d8337e12309e",
+    "test_token_ids.npy": "351c02ffaf77bb3e6b7077b27879133b2f4235110aa952b6214da8286e4640c9",
+    "train_token_ids.npy": "434525cde025509c05d3bd6d5da89f6ecf424448e63dbdee675b04d8b4fad996",
+    "validation_token_ids.npy": "e6f63ae3310eeb663643b7c39727ce71f0c2d4ad55b149beac5401985c07e55d",
+    "validation_source_rows.npy": "9aacf1b7ab113ff8d69de00ef6318b04ec56f604135ff8d401639a061e6c491d",
+    "test_source_rows.npy": "bacce44f06d08f3ef2745825a8e392a9685b9bb4b2c126baadf1833b31f661ad",
+    "train_source_rows.npy": "27009961f2b4f63dad093422adc95af4ce01b0e660be26a401188b9596ec0c45",
+    "validation_window_positions.npy": "7cf37ac48f87d4e2df8673ecb661e20497f97e68a6338331893651258f486faf",
+    "train_window_positions.npy": "b32c58ff3015d2d91a08d50938596469aa328b4a47de98acba9986a09497a6c8",
+    "test_window_positions.npy": "7cf37ac48f87d4e2df8673ecb661e20497f97e68a6338331893651258f486faf"
+  },
+  "splits": {
+    "train": {
+      "n_activations": 65536,
+      "n_source_rows": 664
+    },
+    "validation": {
+      "n_activations": 8192,
+      "n_source_rows": 83
+    },
+    "test": {
+      "n_activations": 8192,
+      "n_source_rows": 100
+    }
+  },
+  "libraries": {
+    "torch": "2.13.0+cu130",
+    "transformers": "5.15.0",
+    "datasets": "5.0.1",
+    "numpy": "2.4.6"
+  },
+  "model": "gpt2",
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+}

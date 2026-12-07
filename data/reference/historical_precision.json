@@ -1,0 +1,128 @@
+{
+  "slice": [
+    200000,
+    300000
+  ],
+  "batch_size": 256,
+  "threads": 4,
+  "precision": "float32 versus float64 recomputation from identical saved float32 parameters and scaled float32 inputs",
+  "runs": [
+    {
+      "condition": "all",
+      "seed": 0,
+      "exact_top1_tie_fraction": {
+        "float32": 0.07055,
+        "float64": 0.00049
+      },
+      "top1_disagreement": 0.0593,
+      "topm_set_disagreement": 0.00019
+    },
+    {
+      "condition": "all",
+      "seed": 1,
+      "exact_top1_tie_fraction": {
+        "float32": 0.05326,
+        "float64": 0.00022
+      },
+      "top1_disagreement": 0.04363,
+      "topm_set_disagreement": 0.00022
+    },
+    {
+      "condition": "all",
+      "seed": 2,
+      "exact_top1_tie_fraction": {
+        "float32": 0.05918,
+        "float64": 0.00019
+      },
+      "top1_disagreement": 0.04733,
+      "topm_set_disagreement": 0.00026
+    },
+    {
+      "condition": "winner",
+      "seed": 0,
+      "exact_top1_tie_fraction": {
+        "float32": 0.0,
+        "float64": 0.0
+      },
+      "top1_disagreement": 0.0,
+      "topm_set_disagreement": 3e-05
+    },
+    {
+      "condition": "winner",
+      "seed": 1,
+      "exact_top1_tie_fraction": {
+        "float32": 0.0,
+        "float64": 0.0
+      },
+      "top1_disagreement": 0.0,
+      "topm_set_disagreement": 0.0
+    },
+    {
+      "condition": "winner",
+      "seed": 2,
+      "exact_top1_tie_fraction": {
+        "float32": 0.0,
+        "float64": 0.0
+      },
+      "top1_disagreement": 0.0,
+      "topm_set_disagreement": 0.0
+    }
+  ],
+  "pairwise": [
+    {
+      "condition": "all",
+      "seeds": [
+        0,
+        1
+      ],
+      "float32": 0.4482340003432395,
+      "float64": 0.45405101628709965
+    },
+    {
+      "condition": "all",
+      "seeds": [
+        0,
+        2
+      ],
+      "float32": 0.44058612237163275,
+      "float64": 0.4461840683934116
+    },
+    {
+      "condition": "all",
+      "seeds": [
+        1,
+        2
+      ],
+      "float32": 0.4728393955537425,
+      "float64": 0.4790616972731721
+    },
+    {
+      "condition": "winner",
+      "seeds": [
+        0,
+        1
+      ],
+      "float32": 0.6478159651206525,
+      "float64": 0.6478159651206525
+    },
+    {
+      "condition": "winner",
+      "seeds": [
+        0,
+        2
+      ],
+      "float32": 0.6342746423650951,
+      "float64": 0.6342746423650951
+    },
+    {
+      "condition": "winner",
+      "seeds": [
+        1,
+        2
+      ],
+      "float32": 0.6670421007934001,
+      "float64": 0.6670421007934001
+    }
+  ],
+  "wall_seconds": 102.62196087837219
+}

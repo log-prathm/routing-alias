@@ -1,0 +1,70 @@
+{
+  "historical_sibling_ties": [
+    {
+      "condition": "all",
+      "seed": 0,
+      "reported": 0.8418060633067416,
+      "lower": 0.8411449343956442,
+      "tie_average": 0.8418033743113025,
+      "upper": 0.8424824595169278,
+      "tied_features": 758,
+      "tied_score_mass_fraction": 0.1908325,
+      "eligible_features": 2922
+    },
+    {
+      "condition": "all",
+      "seed": 1,
+      "reported": 0.838144866035193,
+      "lower": 0.8374139253865702,
+      "tie_average": 0.8380846270152044,
+      "upper": 0.8386751215010274,
+      "tied_features": 636,
+      "tied_score_mass_fraction": 0.146435,
+      "eligible_features": 2928
+    },
+    {
+      "condition": "all",
+      "seed": 2,
+      "reported": 0.8499568860212386,
+      "lower": 0.8492742700014831,
+      "tie_average": 0.8499963063320568,
+      "upper": 0.85061850187218,
+      "tied_features": 710,
+      "tied_score_mass_fraction": 0.16129875,
+      "eligible_features": 2942
+    },
+    {
+      "condition": "winner",
+      "seed": 0,
+      "reported": 0.40602353150550713,
+      "lower": 0.4060138242605477,
+      "tie_average": 0.40602084681432477,
+      "upper": 0.4060278693681018,
+      "tied_features": 13,
+      "tied_score_mass_fraction": 0.0045775,
+      "eligible_features": 2636
+    },
+    {
+      "condition": "winner",
+      "seed": 1,
+      "reported": 0.4061441512586422,
+      "lower": 0.4060748569824544,
+      "tie_average": 0.4062152544255807,
+      "upper": 0.4063556518687071,
+      "tied_features": 14,
+      "tied_score_mass_fraction": 0.003685,
+      "eligible_features": 2609
+    },
+    {
+      "condition": "winner",
+      "seed": 2,
+      "reported": 0.4072198657691416,
+      "lower": 0.4071833403391972,
+      "tie_average": 0.407209561454141,
+      "upper": 0.4072346902300011,
+      "tied_features": 15,
+      "tied_score_mass_fraction": 0.005705,
+      "eligible_features": 2591
+    }
+  ]
+}

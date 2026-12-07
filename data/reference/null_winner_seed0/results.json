@@ -1,0 +1,2935 @@
+{
+  "configuration": {
+    "condition": "winner",
+    "seed": 0,
+    "replicates": 99,
+    "sweeps": 40,
+    "out_dir": "routing_mechanism/null_winner_seed0",
+    "val_path": "val_acts_l6.npy"
+  },
+  "checkpoint": "stability_runs/gpt2_l6_gsd_m8_winnerema_step2000_seed0.pt",
+  "checkpoint_sha256": "56573fe073946e246ae1ec6e8f6f53ea07984e0ee5c9ece4d40f47b08350e901",
+  "protocol": "routing_mechanism/MATCHED_NULL_PROTOCOL.md",
+  "observed": {
+    "heldout": {
+      "all_source_iou": 0.40602353150550713,
+      "conditional_iou": 0.41064690231696827,
+      "eligible_mass": 0.98874125,
+      "n_matched": 2636
+    },
+    "discovery": {
+      "all_source_iou": 0.4284261443605034,
+      "conditional_iou": 0.430482370307425,
+      "eligible_mass": 0.9952234375,
+      "n_matched": 2636
+    },
+    "random_sibling_heldout": {
+      "all_source_iou": 0.0012015887337270498,
+      "conditional_iou": 0.0012152711679896532,
+      "eligible_mass": 0.98874125,
+      "n_matched": 2636
+    },
+    "eligible_candidates": 2636,
+    "mapping_sha256": "37c375b594440bc75c32dfb18562bc4be8d44eff189f92ba5b02cd481d7e7b93"
+  },
+  "original_repaired_sibling_iou": 0.40602353150550713,
+  "mixing": [
+    {
+      "chain": 0,
+      "sweeps": 0,
+      "heldout": {
+        "all_source_iou": 0.40602353150550713,
+        "conditional_iou": 0.41064690231696827,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.4284261443605034,
+        "conditional_iou": 0.430482370307425,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012015887337270498,
+        "conditional_iou": 0.0012152711679896532,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "37c375b594440bc75c32dfb18562bc4be8d44eff189f92ba5b02cd481d7e7b93",
+      "discovery_original_edge_retention": 1.0
+    },
+    {
+      "chain": 0,
+      "sweeps": 1,
+      "heldout": {
+        "all_source_iou": 0.14827872975746267,
+        "conditional_iou": 0.14996717266267862,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.16466377669281188,
+        "conditional_iou": 0.16545407843935736,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012089409356417391,
+        "conditional_iou": 0.001222707089080929,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "e09b866f007979e2ca49ce2ddcc1684b0d6cebfef3067790f47b40511614f6c3",
+      "discovery_original_edge_retention": 0.505
+    },
+    {
+      "chain": 0,
+      "sweeps": 5,
+      "heldout": {
+        "all_source_iou": 0.007824194249274247,
+        "conditional_iou": 0.007913287980322705,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01438940095688511,
+        "conditional_iou": 0.014458462707662177,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012529178017826451,
+        "conditional_iou": 0.0012671847177233126,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "40f3c6de1e615af63daec5dc77efd6868f0eeade3271ba5be6bf3b1072e7227a",
+      "discovery_original_edge_retention": 0.0394578125
+    },
+    {
+      "chain": 0,
+      "sweeps": 10,
+      "heldout": {
+        "all_source_iou": 0.003977347472632748,
+        "conditional_iou": 0.0040226373407934056,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011567203957668951,
+        "conditional_iou": 0.011622720609078251,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001297773936970426,
+        "conditional_iou": 0.001312551627607755,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "03b55b54481629c763adb19bb5760b6f2b9010f6952a56b32982fdd201825c1f",
+      "discovery_original_edge_retention": 0.009165625
+    },
+    {
+      "chain": 0,
+      "sweeps": 20,
+      "heldout": {
+        "all_source_iou": 0.00391583995831036,
+        "conditional_iou": 0.003960429443305172,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011568409128312826,
+        "conditional_iou": 0.011623931563923629,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001246598558225422,
+        "conditional_iou": 0.001260793517237621,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4027f5d89524b84244c25dc282267f2ca8c31640e6789e7f09c849ac90b652e0",
+      "discovery_original_edge_retention": 0.0082515625
+    },
+    {
+      "chain": 0,
+      "sweeps": 40,
+      "heldout": {
+        "all_source_iou": 0.0038792388674026954,
+        "conditional_iou": 0.003923411577500884,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011515751661808637,
+        "conditional_iou": 0.01157102136856442,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001277256061704572,
+        "conditional_iou": 0.0012918001162635544,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "772e01339758d4f85fd15613f3d3653567f93a08d9019e3d2a50cb8ddd5e9d65",
+      "discovery_original_edge_retention": 0.00796875
+    },
+    {
+      "chain": 1,
+      "sweeps": 0,
+      "heldout": {
+        "all_source_iou": 0.40602353150550713,
+        "conditional_iou": 0.41064690231696827,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.4284261443605034,
+        "conditional_iou": 0.430482370307425,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0011451021091643506,
+        "conditional_iou": 0.0011581413328960945,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "37c375b594440bc75c32dfb18562bc4be8d44eff189f92ba5b02cd481d7e7b93",
+      "discovery_original_edge_retention": 1.0
+    },
+    {
+      "chain": 1,
+      "sweeps": 1,
+      "heldout": {
+        "all_source_iou": 0.1490322642165284,
+        "conditional_iou": 0.1507292875831047,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.16420625166069588,
+        "conditional_iou": 0.1649943575215449,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012428037564134876,
+        "conditional_iou": 0.0012569555041963584,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "86fdead183a821a14c8b88b9328bb4ca2d8ea87e700ddffe6df99c2ca0e0f16c",
+      "discovery_original_edge_retention": 0.50501875
+    },
+    {
+      "chain": 1,
+      "sweeps": 5,
+      "heldout": {
+        "all_source_iou": 0.007915388490131615,
+        "conditional_iou": 0.008005520645701406,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.014267176581519072,
+        "conditional_iou": 0.014335651717927987,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013156099887475334,
+        "conditional_iou": 0.0013305907776655758,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4e0d8781e1dc7f10b53c075b3287c7c823a5c0e87c67ad9edbd050f78186093b",
+      "discovery_original_edge_retention": 0.039265625
+    },
+    {
+      "chain": 1,
+      "sweeps": 10,
+      "heldout": {
+        "all_source_iou": 0.0038618387349088376,
+        "conditional_iou": 0.003905813310518639,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011584762286673336,
+        "conditional_iou": 0.011640363209064131,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012965224812125451,
+        "conditional_iou": 0.0013112859215821582,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "892f94347fc87bd3624665267de4018a28aebbb190dc22e331e5dc9535cccce0",
+      "discovery_original_edge_retention": 0.0091890625
+    },
+    {
+      "chain": 1,
+      "sweeps": 20,
+      "heldout": {
+        "all_source_iou": 0.004032181329564425,
+        "conditional_iou": 0.004078095588268847,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011648430798328181,
+        "conditional_iou": 0.011704337296948135,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013387522559537438,
+        "conditional_iou": 0.0013539965647774317,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "af93bf70f1e96789413b72037c990b631e6086b8603caaf9e0383372d370c960",
+      "discovery_original_edge_retention": 0.0083046875
+    },
+    {
+      "chain": 1,
+      "sweeps": 40,
+      "heldout": {
+        "all_source_iou": 0.003998060457042328,
+        "conditional_iou": 0.004043586182979953,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011489459230330568,
+        "conditional_iou": 0.011544602746888753,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001328958380647111,
+        "conditional_iou": 0.0013440911670744098,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "1e96cb1e47f9a0d67fb4bdee842b9a8aa8cb520c1bc3779a299eedcc621256b9",
+      "discovery_original_edge_retention": 0.0082046875
+    },
+    {
+      "chain": 2,
+      "sweeps": 0,
+      "heldout": {
+        "all_source_iou": 0.40602353150550713,
+        "conditional_iou": 0.41064690231696827,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.4284261443605034,
+        "conditional_iou": 0.430482370307425,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.000609405592141356,
+        "conditional_iou": 0.0006163448648889242,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "37c375b594440bc75c32dfb18562bc4be8d44eff189f92ba5b02cd481d7e7b93",
+      "discovery_original_edge_retention": 1.0
+    },
+    {
+      "chain": 2,
+      "sweeps": 1,
+      "heldout": {
+        "all_source_iou": 0.14794011630396772,
+        "conditional_iou": 0.1496247034337525,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.16503955387163008,
+        "conditional_iou": 0.16583165915606773,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0009872463324147266,
+        "conditional_iou": 0.0009984880598586602,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "ce248d4bffce97b0b67394475ec0c694140019f09fbde121e61bc32f6299420b",
+      "discovery_original_edge_retention": 0.503353125
+    },
+    {
+      "chain": 2,
+      "sweeps": 5,
+      "heldout": {
+        "all_source_iou": 0.007874188388363528,
+        "conditional_iou": 0.007963851400316845,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.014321252085618527,
+        "conditional_iou": 0.01438998675673625,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001255791259075141,
+        "conditional_iou": 0.0012700908949385302,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "0f100ef1709249f52b4bcf419dc2c5285984deb54ff371706617cf45c02334d0",
+      "discovery_original_edge_retention": 0.0393890625
+    },
+    {
+      "chain": 2,
+      "sweeps": 10,
+      "heldout": {
+        "all_source_iou": 0.003993795350758532,
+        "conditional_iou": 0.00403927251013198,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011575619259166862,
+        "conditional_iou": 0.01163117629971095,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012878877256551353,
+        "conditional_iou": 0.001302552842470298,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "72a4b4a92ba24b7feea9b7e3a8e10aaf59c7532749917d8077f723a2b95aa275",
+      "discovery_original_edge_retention": 0.0091796875
+    },
+    {
+      "chain": 2,
+      "sweeps": 20,
+      "heldout": {
+        "all_source_iou": 0.0040109081273621595,
+        "conditional_iou": 0.00405658014911602,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011590938443949,
+        "conditional_iou": 0.01164656900872976,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012550306240774578,
+        "conditional_iou": 0.001269321598625988,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4b071bca5d174f44b0a2743eea0dc0aee31aedda42594b02dea3335c81ddedd9",
+      "discovery_original_edge_retention": 0.008121875
+    },
+    {
+      "chain": 2,
+      "sweeps": 40,
+      "heldout": {
+        "all_source_iou": 0.00406147552102299,
+        "conditional_iou": 0.004107723351304489,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011567127275633218,
+        "conditional_iou": 0.011622643559008041,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012743448149721624,
+        "conditional_iou": 0.0012888557193018522,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "c132d02572bddb4ed964c50c3bdaf74baa4042554d2909c21270d672474eb89d",
+      "discovery_original_edge_retention": 0.0083546875
+    },
+    {
+      "chain": 3,
+      "sweeps": 0,
+      "heldout": {
+        "all_source_iou": 0.40602353150550713,
+        "conditional_iou": 0.41064690231696827,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.4284261443605034,
+        "conditional_iou": 0.430482370307425,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0018843078346795483,
+        "conditional_iou": 0.0019057643591582209,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "37c375b594440bc75c32dfb18562bc4be8d44eff189f92ba5b02cd481d7e7b93",
+      "discovery_original_edge_retention": 1.0
+    },
+    {
+      "chain": 3,
+      "sweeps": 1,
+      "heldout": {
+        "all_source_iou": 0.147946193148534,
+        "conditional_iou": 0.14963084947506136,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.16417554362336886,
+        "conditional_iou": 0.16496350210137498,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0015886326609683187,
+        "conditional_iou": 0.001606722346183411,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "71d03f5c56e894512aac6967b7491c8940fff70199618f717a38ab2aa0c5478d",
+      "discovery_original_edge_retention": 0.50435625
+    },
+    {
+      "chain": 3,
+      "sweeps": 5,
+      "heldout": {
+        "all_source_iou": 0.00784519731968212,
+        "conditional_iou": 0.007934530211703131,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.014280344414339187,
+        "conditional_iou": 0.014348882749597811,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013828317022710275,
+        "conditional_iou": 0.0013985779416718252,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "662a0c1cfd854fdd892f9f317db6198b1722b26be98932b8de0de90c7787740b",
+      "discovery_original_edge_retention": 0.0390109375
+    },
+    {
+      "chain": 3,
+      "sweeps": 10,
+      "heldout": {
+        "all_source_iou": 0.003956356508752434,
+        "conditional_iou": 0.004001407353796995,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011666824404676274,
+        "conditional_iou": 0.011722819183180936,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001414600775827501,
+        "conditional_iou": 0.001430708768171148,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4b63f66af0022ab94b9fde700e372dddcb092eab120a233739381ca549e5b876",
+      "discovery_original_edge_retention": 0.0093375
+    },
+    {
+      "chain": 3,
+      "sweeps": 20,
+      "heldout": {
+        "all_source_iou": 0.004026472511205559,
+        "conditional_iou": 0.004072321763864468,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011500142661885086,
+        "conditional_iou": 0.011555337453440033,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013954051834609382,
+        "conditional_iou": 0.0014112945964992745,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "3847bea83aef1e59762df205d5909cee0e5d30bdded3da17b08c329da8ebd8f8",
+      "discovery_original_edge_retention": 0.0082546875
+    },
+    {
+      "chain": 3,
+      "sweeps": 40,
+      "heldout": {
+        "all_source_iou": 0.0038915947023764478,
+        "conditional_iou": 0.003935908107784972,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01152944767417472,
+        "conditional_iou": 0.011584783114771369,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001396898018223804,
+        "conditional_iou": 0.0014128044301012059,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "41d1e5f6b55f080b0a69ede17b8234d9c850a1a0690f7b882abac37381b5d684",
+      "discovery_original_edge_retention": 0.0083484375
+    }
+  ],
+  "replicates": [
+    {
+      "replicate": 0,
+      "heldout": {
+        "all_source_iou": 0.003965614635301835,
+        "conditional_iou": 0.004010770902196944,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01152406300299369,
+        "conditional_iou": 0.011579372599928034,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001292479517914524,
+        "conditional_iou": 0.0013071969212516664,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "7fb0d118e761298f703b678c0ee698617d72794964f6a09f409744613f80b6c6"
+    },
+    {
+      "replicate": 1,
+      "heldout": {
+        "all_source_iou": 0.003952329331827964,
+        "conditional_iou": 0.003997334319598746,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011509558029304178,
+        "conditional_iou": 0.011564798009797853,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013579985084033357,
+        "conditional_iou": 0.0013734619733963113,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "04d606d111f0c7a6e71e490c0ffbf3b0fc544f71aa1261d17cd31808a57a4bfc"
+    },
+    {
+      "replicate": 2,
+      "heldout": {
+        "all_source_iou": 0.003957290929730851,
+        "conditional_iou": 0.004002352414983042,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01155133295730807,
+        "conditional_iou": 0.011606773436048698,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012720053238291591,
+        "conditional_iou": 0.0012864895884834976,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "5cb2ffd93af8488efcec94a1d9f53dbbef87ed808b4315a3325278cfb003785b"
+    },
+    {
+      "replicate": 3,
+      "heldout": {
+        "all_source_iou": 0.003987161974063382,
+        "conditional_iou": 0.0040325635994891305,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011536632302680707,
+        "conditional_iou": 0.011592002225812439,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013872915771645216,
+        "conditional_iou": 0.0014030886009504728,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "c2d6623e1df485cf063c035457dcf0c0207f2f598463c7d32d09fc3e61b0e7b2"
+    },
+    {
+      "replicate": 4,
+      "heldout": {
+        "all_source_iou": 0.003986681324386375,
+        "conditional_iou": 0.004032077476676911,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011582835600355772,
+        "conditional_iou": 0.011638427275639568,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013824651557286123,
+        "conditional_iou": 0.0013982072212812122,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "b492216294dd3687df0154e057dd6cfac88765ea3a85c81b45fdd648b58f11f2"
+    },
+    {
+      "replicate": 5,
+      "heldout": {
+        "all_source_iou": 0.004045420418438722,
+        "conditional_iou": 0.004091485430024005,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011568311113745842,
+        "conditional_iou": 0.011623833078936953,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012612816430974077,
+        "conditional_iou": 0.0012756437977048168,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "2ee65420ab02198faa996d12e14fe478059db7e3b41d79f1a910f74ec2ea1419"
+    },
+    {
+      "replicate": 6,
+      "heldout": {
+        "all_source_iou": 0.0038448962515053257,
+        "conditional_iou": 0.003888677903855357,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011632427581957492,
+        "conditional_iou": 0.01168825727333968,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013170907801998907,
+        "conditional_iou": 0.00133208843082039,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "7b8825e06f724c780e9ecec32c799ee29f3fce5295ceca49446b668cab81a869"
+    },
+    {
+      "replicate": 7,
+      "heldout": {
+        "all_source_iou": 0.0039012489597833313,
+        "conditional_iou": 0.003945672297765802,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011577738343221882,
+        "conditional_iou": 0.011633305554283513,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001388275638089442,
+        "conditional_iou": 0.0014040838673307521,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "92d5d53441ebf6d89ad288ae130859affea71032d37096208984aa9d5bf6ad53"
+    },
+    {
+      "replicate": 8,
+      "heldout": {
+        "all_source_iou": 0.0039066557559230075,
+        "conditional_iou": 0.00395114066083822,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01149811619114924,
+        "conditional_iou": 0.011553301256683114,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012452688608635735,
+        "conditional_iou": 0.001259448678674601,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "ee1a3bce008a6c126454d5dd5d4779f7d04ee48cdd8e99655887475fd31c1dd7"
+    },
+    {
+      "replicate": 9,
+      "heldout": {
+        "all_source_iou": 0.003881593725058801,
+        "conditional_iou": 0.003925793249810101,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011613525830776593,
+        "conditional_iou": 0.011669264803439272,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013134518152524497,
+        "conditional_iou": 0.0013284080291506497,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "b35c3b56cddf32c9ecdc7458341345a6ac53f4e0de2d9e975c6a7348aa882777"
+    },
+    {
+      "replicate": 10,
+      "heldout": {
+        "all_source_iou": 0.004019276345423043,
+        "conditional_iou": 0.004065043655681447,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.0115320786175722,
+        "conditional_iou": 0.011587426685348937,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013160736603501414,
+        "conditional_iou": 0.001331059729074863,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "0f14c11575959db46285c38fe2ea550e8251a2113e11a3cc2f7b1e748a1082f9"
+    },
+    {
+      "replicate": 11,
+      "heldout": {
+        "all_source_iou": 0.0040668008405343814,
+        "conditional_iou": 0.004113109309978097,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011541407411440977,
+        "conditional_iou": 0.011596800252647765,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.00123257379112848,
+        "conditional_iou": 0.0012466090507789376,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "9b94e7c6f285aea707b9f2e97f22189431e784fe4009d2206f72bd4e9a5f8f1c"
+    },
+    {
+      "replicate": 12,
+      "heldout": {
+        "all_source_iou": 0.003981070189662136,
+        "conditional_iou": 0.004026402448226101,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.0115778246391091,
+        "conditional_iou": 0.01163339226434677,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.00118508957480794,
+        "conditional_iou": 0.0011985841339257769,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "83052b78ec2e08ad98b56e0c7a8c218da915d69f13ff62327da8b71b0d3acda3"
+    },
+    {
+      "replicate": 13,
+      "heldout": {
+        "all_source_iou": 0.003991123847177299,
+        "conditional_iou": 0.004036570586265415,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011609645915565679,
+        "conditional_iou": 0.011665366266623598,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001421555486680907,
+        "conditional_iou": 0.0014377426719891652,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4bc7559a81512e3481b31f58b6b33625f469ced61e1e27dccbabb1c6b7406dce"
+    },
+    {
+      "replicate": 14,
+      "heldout": {
+        "all_source_iou": 0.0039492880842741385,
+        "conditional_iou": 0.003994258441502404,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011602789604896135,
+        "conditional_iou": 0.011658477049176342,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012281921483334583,
+        "conditional_iou": 0.0012421775144239792,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4f7179774e23bd485c4bc244c09d3f8c30ee82aca40eed91adabea850c910bbb"
+    },
+    {
+      "replicate": 15,
+      "heldout": {
+        "all_source_iou": 0.003995137478055155,
+        "conditional_iou": 0.004040629920168856,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.0114850753705596,
+        "conditional_iou": 0.011540197846837384,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013500953654581138,
+        "conditional_iou": 0.0013654688377349625,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "7098ccc60e2195492132b577678aebd5d4ee05ed820492906ed16009f4ad74ef"
+    },
+    {
+      "replicate": 16,
+      "heldout": {
+        "all_source_iou": 0.0039356644030034285,
+        "conditional_iou": 0.003980479628015346,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011570148029665673,
+        "conditional_iou": 0.011625678811111876,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001373683137471374,
+        "conditional_iou": 0.0013893252025961027,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "2b1230ddcadc95517edd92e2dda45f058ce0bd10412888cfdcfd4a8b10896416"
+    },
+    {
+      "replicate": 17,
+      "heldout": {
+        "all_source_iou": 0.003922945368739302,
+        "conditional_iou": 0.003967615762707687,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01166698418003252,
+        "conditional_iou": 0.011722979725377017,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012871068639811062,
+        "conditional_iou": 0.0013017630891612,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "d0204c3f2e15d865553bc575e3cd83d22c94396e63dde0a5ca014df8a5748626"
+    },
+    {
+      "replicate": 18,
+      "heldout": {
+        "all_source_iou": 0.004039888918979217,
+        "conditional_iou": 0.0040858909436409345,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011601271636907171,
+        "conditional_iou": 0.01165695179571891,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0011945427291669723,
+        "conditional_iou": 0.0012081449309078308,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "63c947bec56e2c856a671d7d90f6fc0412350d68d9406b23b648c2b61977784d"
+    },
+    {
+      "replicate": 19,
+      "heldout": {
+        "all_source_iou": 0.003913986045819533,
+        "conditional_iou": 0.003958554420400213,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011461971197437295,
+        "conditional_iou": 0.011516982785523773,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001368115403882407,
+        "conditional_iou": 0.0013836940694872465,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "acf2279dc3ced82d63a7c3453e5098b93223c6b2261dcdd86ffb72320b6554d0"
+    },
+    {
+      "replicate": 20,
+      "heldout": {
+        "all_source_iou": 0.003784382498960949,
+        "conditional_iou": 0.003827475084063651,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01155125759983594,
+        "conditional_iou": 0.011606697716899317,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0014075514646563337,
+        "conditional_iou": 0.0014235791868260112,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "e65d3691a56f68347faf7ffb71daa459f9472b59c9098bc9139b0072136c250c"
+    },
+    {
+      "replicate": 21,
+      "heldout": {
+        "all_source_iou": 0.0037215269486522364,
+        "conditional_iou": 0.0037639038005668683,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011595448339399468,
+        "conditional_iou": 0.011651100549367304,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001249873685566332,
+        "conditional_iou": 0.0012641059382991577,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4fd63bfa46ec3a9d5313cf59b6695bdf9b79bc8825a07d4cbb5d7318b63bcd6b"
+    },
+    {
+      "replicate": 22,
+      "heldout": {
+        "all_source_iou": 0.003969945908920821,
+        "conditional_iou": 0.004015151495824434,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011505785083548091,
+        "conditional_iou": 0.011561006955835576,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012360760761888142,
+        "conditional_iou": 0.00125015121619414,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "154bb9db2f97fb88f986f2cd9e9d00def8df1dc25166302cf3e4dbe1ab9a7423"
+    },
+    {
+      "replicate": 23,
+      "heldout": {
+        "all_source_iou": 0.0038941172808447913,
+        "conditional_iou": 0.003938459410735408,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011603315438651335,
+        "conditional_iou": 0.011659005406664103,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013353317935118764,
+        "conditional_iou": 0.001350537153690995,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "8a00a56a442cfdb40da44d936be5556edfbd46b63d5310b7ca85c51a0a07b0a2"
+    },
+    {
+      "replicate": 24,
+      "heldout": {
+        "all_source_iou": 0.0039021917135916282,
+        "conditional_iou": 0.003946625786667268,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011540822772749525,
+        "conditional_iou": 0.011596212807990192,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012718252784479395,
+        "conditional_iou": 0.0012863074929340102,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "56b20a836f2167f6b4d7e553fa4a38b3604044862b125a18c28f4b57f45c45fd"
+    },
+    {
+      "replicate": 25,
+      "heldout": {
+        "all_source_iou": 0.00399608674003092,
+        "conditional_iou": 0.004041589991345986,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011552321436723923,
+        "conditional_iou": 0.011607766659659203,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013029222036655952,
+        "conditional_iou": 0.0013177585173730693,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "6ffd511741f062a928106110e7cf8fcd53da42cd1088937f363a421f3a50bb7c"
+    },
+    {
+      "replicate": 26,
+      "heldout": {
+        "all_source_iou": 0.004019293227127989,
+        "conditional_iou": 0.004065060729617571,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011543149945422817,
+        "conditional_iou": 0.01159855114989976,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012973657132975412,
+        "conditional_iou": 0.0013121387555111524,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "12f2d7a7274a0bcb3ed7b49e2a7dc4706d3d929b19239ecb63657e29def90db9"
+    },
+    {
+      "replicate": 27,
+      "heldout": {
+        "all_source_iou": 0.003938680089851266,
+        "conditional_iou": 0.003983529654347147,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011576458066978733,
+        "conditional_iou": 0.011632019133370473,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013176937487390202,
+        "conditional_iou": 0.0013326982653338478,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "02d9ddbe3884983b37092d2eae132c0559bbd57d0475d4702aeda39ad25c1a59"
+    },
+    {
+      "replicate": 28,
+      "heldout": {
+        "all_source_iou": 0.003976632132264988,
+        "conditional_iou": 0.004021913854878602,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011542093169982514,
+        "conditional_iou": 0.011597489302478886,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012045712590285943,
+        "conditional_iou": 0.0012182876551661969,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "f77d4f6809ef8594f2dfd538c726209d805e5de7bece9a4ff1b3558e66b838cf"
+    },
+    {
+      "replicate": 29,
+      "heldout": {
+        "all_source_iou": 0.004019388481928159,
+        "conditional_iou": 0.00406515706907966,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011584082196667282,
+        "conditional_iou": 0.011639679854974558,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013439805645780985,
+        "conditional_iou": 0.0013592844079056057,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "9038e42510decb32ae5c7ae503faa85efcbcb7cb5d8fc7b7dab0415ffb4b2334"
+    },
+    {
+      "replicate": 30,
+      "heldout": {
+        "all_source_iou": 0.004089865381617772,
+        "conditional_iou": 0.0041364364859034376,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011579796052274785,
+        "conditional_iou": 0.011635373139285402,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012351816739321864,
+        "conditional_iou": 0.0012492466294211821,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "cfff88cd8f3692b98349ccf2d5a96184206fff13bc6a359005a6a688d39a18a3"
+    },
+    {
+      "replicate": 31,
+      "heldout": {
+        "all_source_iou": 0.003935984324700854,
+        "conditional_iou": 0.003980803192646058,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011534256091691846,
+        "conditional_iou": 0.011589614610228517,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0014225433823420413,
+        "conditional_iou": 0.001438741816771619,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "722369749016f46d642c04730bc0c342f4d71f1cbf6cc7825b39a581384c59db"
+    },
+    {
+      "replicate": 32,
+      "heldout": {
+        "all_source_iou": 0.00400425236031712,
+        "conditional_iou": 0.00404984859316542,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011553289471380927,
+        "conditional_iou": 0.011608739340386491,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013090198763437276,
+        "conditional_iou": 0.0013239256239625157,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "79d86874561a70d1058907f250ad8c0f4ed40e43d4827ed087d74b182dc3c134"
+    },
+    {
+      "replicate": 33,
+      "heldout": {
+        "all_source_iou": 0.003980107140355138,
+        "conditional_iou": 0.004025428432722048,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01155948232386244,
+        "conditional_iou": 0.011614961915386402,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013024929256744595,
+        "conditional_iou": 0.0013173243512136867,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "86308800019eaf5f8df39a908e9eb41e79e7def4edc8075f3b43fa7f028e8c69"
+    },
+    {
+      "replicate": 34,
+      "heldout": {
+        "all_source_iou": 0.00400566775733066,
+        "conditional_iou": 0.004051280107238026,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01154897447995702,
+        "conditional_iou": 0.011604403639214958,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001357590196761866,
+        "conditional_iou": 0.00137304901232943,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "b5156ce46d935dc040f5db77443fd03c3ca6695b9370230351e4e3070867a790"
+    },
+    {
+      "replicate": 35,
+      "heldout": {
+        "all_source_iou": 0.004012711385832381,
+        "conditional_iou": 0.004058403941205427,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011545430834847797,
+        "conditional_iou": 0.011600842986425145,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013520945301189289,
+        "conditional_iou": 0.0013674907667895204,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "c19e9e824903a847ffc4dca1fc163fdb94c8edc52258a97900b7c202de4b5c8b"
+    },
+    {
+      "replicate": 36,
+      "heldout": {
+        "all_source_iou": 0.003935746737366715,
+        "conditional_iou": 0.003980562899916145,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01153809668806047,
+        "conditional_iou": 0.011593473639491604,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013810343025700256,
+        "conditional_iou": 0.0013967600750651656,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "bc516c332a35068b33e4622efad16864e97da2b2298d330ab45d7add46d23a47"
+    },
+    {
+      "replicate": 37,
+      "heldout": {
+        "all_source_iou": 0.00397505528185626,
+        "conditional_iou": 0.0040203190489486096,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011550329930399837,
+        "conditional_iou": 0.011605765595125304,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013183798671628588,
+        "conditional_iou": 0.0013333921965558318,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "99c10c1a4d0f7f21c0bfb7a460fd6c74ef2a2c66011aad7f747a44578e5dff86"
+    },
+    {
+      "replicate": 38,
+      "heldout": {
+        "all_source_iou": 0.003970624711960607,
+        "conditional_iou": 0.004015838028362432,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01162116185492978,
+        "conditional_iou": 0.01167693747659533,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013861669568038042,
+        "conditional_iou": 0.0014019511745907275,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "c9f90777a0f8cf087c6d4c04b63fcef993a6e2fc7e89856767a3a15531566900"
+    },
+    {
+      "replicate": 39,
+      "heldout": {
+        "all_source_iou": 0.00410996863544858,
+        "conditional_iou": 0.004156768654537858,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011528781928412503,
+        "conditional_iou": 0.011584114173770655,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001164548189665657,
+        "conditional_iou": 0.0011778088449992928,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "3ec2f3f13bd437a1c35ef753c589885c42ba4d993597ed4dfe45ea45d3ccf5ce"
+    },
+    {
+      "replicate": 40,
+      "heldout": {
+        "all_source_iou": 0.003978348746948356,
+        "conditional_iou": 0.004023650016572441,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01164955063654041,
+        "conditional_iou": 0.011705462509809925,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013724932033519271,
+        "conditional_iou": 0.001388121718752937,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4114071101ddbffbd95edd9c02c245ab9432e97ddc4da6b39e4903402ad5db77"
+    },
+    {
+      "replicate": 41,
+      "heldout": {
+        "all_source_iou": 0.004029767849426084,
+        "conditional_iou": 0.004075654625945954,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011526896187135923,
+        "conditional_iou": 0.011582219381902292,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001210815383823082,
+        "conditional_iou": 0.0012246028815153427,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "80b32e72601cc64f4362a9c39262670e83c664300a33aae1610690d9ad046917"
+    },
+    {
+      "replicate": 42,
+      "heldout": {
+        "all_source_iou": 0.003909113753225554,
+        "conditional_iou": 0.0039536266472401695,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011519772604731578,
+        "conditional_iou": 0.011575061609952869,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013915666738811682,
+        "conditional_iou": 0.0014074123779918843,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "a6b6a86d3b220b7915c28e1741141fcfd9966761b7884f6f0e278d1ac24c0865"
+    },
+    {
+      "replicate": 43,
+      "heldout": {
+        "all_source_iou": 0.004039826029941145,
+        "conditional_iou": 0.00408582733848835,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01163177681889317,
+        "conditional_iou": 0.011687603386946131,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001233552150573441,
+        "conditional_iou": 0.0012475985507567739,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "664a02ee5056942a8a89ab3c72a4e03bf4f9fc67048847c86b0a3bfc9af8516a"
+    },
+    {
+      "replicate": 44,
+      "heldout": {
+        "all_source_iou": 0.003938631796699132,
+        "conditional_iou": 0.003983480811283166,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011515124906646853,
+        "conditional_iou": 0.011570391605299038,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0014043731124213051,
+        "conditional_iou": 0.001420364642843924,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "da5dd0c8ab67a77929e139cc38c3d9d2d11c8721afd343553adf00e679b1815b"
+    },
+    {
+      "replicate": 45,
+      "heldout": {
+        "all_source_iou": 0.003943057058166342,
+        "conditional_iou": 0.003987956462994076,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011473960491718019,
+        "conditional_iou": 0.011529029622273158,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001313784243254317,
+        "conditional_iou": 0.0013287442424945019,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "44d8cceb3aa94ccb9d7f50b1a30c5322dd09304c57bb8222bbbe0de9ebac773d"
+    },
+    {
+      "replicate": 46,
+      "heldout": {
+        "all_source_iou": 0.004004468052187056,
+        "conditional_iou": 0.004050066741108511,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011479318849783553,
+        "conditional_iou": 0.011534413697711528,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013230803294391558,
+        "conditional_iou": 0.0013381461827744678,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "4cbf8df68f3c6f0b35e443aba6a9f2d82bbea6cc35e99213de02378861a1d6a1"
+    },
+    {
+      "replicate": 47,
+      "heldout": {
+        "all_source_iou": 0.004028996958070371,
+        "conditional_iou": 0.004074874956486716,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011525136122916732,
+        "conditional_iou": 0.011580450870276789,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012746999810949544,
+        "conditional_iou": 0.0012892149296845402,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "603fb4f61845fe7c7e31a961044067a3f81c892630972a692026becc9cb1c53a"
+    },
+    {
+      "replicate": 48,
+      "heldout": {
+        "all_source_iou": 0.003970664282754133,
+        "conditional_iou": 0.0040158780497467185,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01150513792051595,
+        "conditional_iou": 0.011560356686752517,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012815236522771163,
+        "conditional_iou": 0.0012961163016887546,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "41c73c1704ce0634835741e96f8b40e5626fed0de7cc649fcec43912c7b3d788"
+    },
+    {
+      "replicate": 49,
+      "heldout": {
+        "all_source_iou": 0.0040529634700367636,
+        "conditional_iou": 0.00409911437399498,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011602968091775794,
+        "conditional_iou": 0.011658656392701557,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012899128636307297,
+        "conditional_iou": 0.001304601040596546,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "ac73f77ad06fc1b6903e7861547e74399b1bfbc4aa9bc1e372324c8cecb5c87e"
+    },
+    {
+      "replicate": 50,
+      "heldout": {
+        "all_source_iou": 0.003974437741560223,
+        "conditional_iou": 0.004019694476750336,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011596141995690212,
+        "conditional_iou": 0.011651797534852782,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0014697189397752978,
+        "conditional_iou": 0.001486454560053298,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "68a4f6d223dbc3b4d69329d8ca439689d38c528179aab805f7fffab07e8be2f5"
+    },
+    {
+      "replicate": 51,
+      "heldout": {
+        "all_source_iou": 0.0039146910265545525,
+        "conditional_iou": 0.003959267428717627,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011541317638763753,
+        "conditional_iou": 0.011596710049107693,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0011989708268033937,
+        "conditional_iou": 0.0012126234510832776,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "bcad6f659fd7ef56b269e9d6cfc3ff51879684e3622f2b3ceae17b1fd2e9e37b"
+    },
+    {
+      "replicate": 52,
+      "heldout": {
+        "all_source_iou": 0.004038778581507797,
+        "conditional_iou": 0.0040847679628090725,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01154623832827653,
+        "conditional_iou": 0.011601654355408537,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012366132314026745,
+        "conditional_iou": 0.0012506944879690967,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "3bf01417329100555a16ab474a49109dda00bb30137345ef0d9c5ca35659fc71"
+    },
+    {
+      "replicate": 53,
+      "heldout": {
+        "all_source_iou": 0.003956874991314552,
+        "conditional_iou": 0.004001931740295605,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.0116612552614441,
+        "conditional_iou": 0.011717223310915143,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001343649624308599,
+        "conditional_iou": 0.0013589496992348596,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "cd3bc59ff80c2ec2a2898567f9047c218a84d0cdc5116c5b03869c5e95fab73e"
+    },
+    {
+      "replicate": 54,
+      "heldout": {
+        "all_source_iou": 0.0039864924320294134,
+        "conditional_iou": 0.004031886433411585,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011534043521786578,
+        "conditional_iou": 0.011589401020096634,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001360857042861278,
+        "conditional_iou": 0.001376353057851362,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "7b8c76aed648b329ddb38e248fce402292e760485a5c20bb783775fd2cbb0aad"
+    },
+    {
+      "replicate": 55,
+      "heldout": {
+        "all_source_iou": 0.0039629827009767665,
+        "conditional_iou": 0.0040081089981597985,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011500728410844624,
+        "conditional_iou": 0.011555926013694411,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0014896223479571773,
+        "conditional_iou": 0.0015065846074058076,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "255010da3703e34f9761e99fabdbf9e4571dc2cbc6b3e64f2eed47313dc19768"
+    },
+    {
+      "replicate": 56,
+      "heldout": {
+        "all_source_iou": 0.004056513752628181,
+        "conditional_iou": 0.004102705083486889,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011477100662666178,
+        "conditional_iou": 0.011532184864432695,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012830813276556432,
+        "conditional_iou": 0.001297691714243381,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "1cc41d64f36385ec8580bea0dec885bfa467b8caca767dea9b2b4f5245798a43"
+    },
+    {
+      "replicate": 57,
+      "heldout": {
+        "all_source_iou": 0.004115768105682874,
+        "conditional_iou": 0.004162634163066296,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011592357839511354,
+        "conditional_iou": 0.011647995216663447,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013151217449862852,
+        "conditional_iou": 0.0013300969742956362,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "a9ff57337ee89d5635c402e0545ebba79412b35ee157753d7eee03e83d684ba7"
+    },
+    {
+      "replicate": 58,
+      "heldout": {
+        "all_source_iou": 0.0038900338237035136,
+        "conditional_iou": 0.003934329455460176,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01158632818369728,
+        "conditional_iou": 0.011641936621591348,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012156924754264293,
+        "conditional_iou": 0.0012295355083308491,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "abe86d1aa7e8ab600634ad38b7cb6dde5b5d185ff2a2ba49f2e446ca7bee26a1"
+    },
+    {
+      "replicate": 59,
+      "heldout": {
+        "all_source_iou": 0.003933940432152172,
+        "conditional_iou": 0.003978736026389282,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011608524560863259,
+        "conditional_iou": 0.011664239529993242,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012666318698500237,
+        "conditional_iou": 0.001281054947237231,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "0056b1a09b69dc8a200d8b67d618dbeb7011ab07ad1b0812141dce4fe966d80b"
+    },
+    {
+      "replicate": 60,
+      "heldout": {
+        "all_source_iou": 0.004007626795549531,
+        "conditional_iou": 0.004053261452932737,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011530426666885996,
+        "conditional_iou": 0.011585766806145979,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001324424150312285,
+        "conditional_iou": 0.0013395053056725257,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "88f55211c25a311032d6731b236fd8981f024383144d0303074d44a43bbdc1ea"
+    },
+    {
+      "replicate": 61,
+      "heldout": {
+        "all_source_iou": 0.004014072981500272,
+        "conditional_iou": 0.004059781041298997,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011506549565726934,
+        "conditional_iou": 0.011561775107137118,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012658521152806486,
+        "conditional_iou": 0.0012802663136393354,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "c33e74e100fde0ab542fa6ffb47b0bbce9d6a636170ab23c72dd1e0e19636f21"
+    },
+    {
+      "replicate": 62,
+      "heldout": {
+        "all_source_iou": 0.003945196209541226,
+        "conditional_iou": 0.003990119972784817,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011702184645254608,
+        "conditional_iou": 0.011758349134793771,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013541586196217374,
+        "conditional_iou": 0.001369578359982187,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "b16c4134f3b4b6497ba6d3d3be1620eb51dc96c069525ca82c018f534dd84308"
+    },
+    {
+      "replicate": 63,
+      "heldout": {
+        "all_source_iou": 0.003882344343330885,
+        "conditional_iou": 0.003926552415337061,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011538887167622506,
+        "conditional_iou": 0.011594267912950457,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001346612993363554,
+        "conditional_iou": 0.0013619468120335365,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "c5bdaa73e67e5cfb2be16b528f46bda8a4cab2967f219f6dc5e7b830fa9f6055"
+    },
+    {
+      "replicate": 64,
+      "heldout": {
+        "all_source_iou": 0.004059957887241913,
+        "conditional_iou": 0.004106188436299095,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011613865664963658,
+        "conditional_iou": 0.011669606268656285,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013031724729684504,
+        "conditional_iou": 0.0013180116364806772,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "0099008998f177af1bbb9d723256054fcd2d422e1d0d781ed6a93fff20f3d1c8"
+    },
+    {
+      "replicate": 65,
+      "heldout": {
+        "all_source_iou": 0.003940858961850353,
+        "conditional_iou": 0.003985733337058966,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011640263376712767,
+        "conditional_iou": 0.011696130675894343,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013025474410466183,
+        "conditional_iou": 0.001317379487349818,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "85a523a53e2f60e6fab665816ac17a49591bc8a7927a4cf68ca92cf0f87821c4"
+    },
+    {
+      "replicate": 66,
+      "heldout": {
+        "all_source_iou": 0.004026972234463474,
+        "conditional_iou": 0.004072827177447562,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01158299818185489,
+        "conditional_iou": 0.011638590637446567,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013266072340448222,
+        "conditional_iou": 0.0013417132480766046,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "0e0c11d02c00fd793d7f63f2cfee2c3972ecf07ef70dbaf327960104ea0e05d7"
+    },
+    {
+      "replicate": 67,
+      "heldout": {
+        "all_source_iou": 0.004003269437379116,
+        "conditional_iou": 0.004048854477730262,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011575794233022716,
+        "conditional_iou": 0.011631352113351647,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0014748960466834968,
+        "conditional_iou": 0.001491690618433788,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "9a256685a34b0a9fef312466a6cb2600a6132e9cde4697aac3c6f4451797e045"
+    },
+    {
+      "replicate": 68,
+      "heldout": {
+        "all_source_iou": 0.0038700616878400837,
+        "conditional_iou": 0.003914129897827246,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011568965978548479,
+        "conditional_iou": 0.011624491086755057,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013282139431193014,
+        "conditional_iou": 0.0013433382526715674,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "ebc46df9fa5df0fe51ba2764a64a41139af57bc163fe5e33bf4998ad4beab21a"
+    },
+    {
+      "replicate": 69,
+      "heldout": {
+        "all_source_iou": 0.004002416322442404,
+        "conditional_iou": 0.004047991648413985,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011522522597419234,
+        "conditional_iou": 0.011577824801196198,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013498288589505025,
+        "conditional_iou": 0.0013651992965303132,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "0742e70e27512108c918ab4f0a83b5ad6b2eaa4974455791c358597a447dde40"
+    },
+    {
+      "replicate": 70,
+      "heldout": {
+        "all_source_iou": 0.004059489156888903,
+        "conditional_iou": 0.004105714368535653,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011472574848738978,
+        "conditional_iou": 0.011527637328917888,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012472659307393502,
+        "conditional_iou": 0.0012614684890909025,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "28e5737056fc696b1a0ec10499837a27e1979dff7bf59fc6ffa166dbc58c2e41"
+    },
+    {
+      "replicate": 71,
+      "heldout": {
+        "all_source_iou": 0.003882289664337319,
+        "conditional_iou": 0.003926497113716373,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01154474990401438,
+        "conditional_iou": 0.011600158787472668,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012175499760401797,
+        "conditional_iou": 0.0012314141602165175,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "fcdb62f4aa4de75262fedf0c40d740a75967950f219712891a2f70d4300d26bc"
+    },
+    {
+      "replicate": 72,
+      "heldout": {
+        "all_source_iou": 0.003910969641707239,
+        "conditional_iou": 0.0039555036686365,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011599494374018011,
+        "conditional_iou": 0.011655166002878635,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013527026484215084,
+        "conditional_iou": 0.0013681058097065422,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "52d2af21e18ee4b710708687828cc78ab3bdf83457c18f1e0edc9b9ca0d372a0"
+    },
+    {
+      "replicate": 73,
+      "heldout": {
+        "all_source_iou": 0.0038307457274331345,
+        "conditional_iou": 0.003874366248432676,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01160874762122986,
+        "conditional_iou": 0.011664463660935296,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013581679876486026,
+        "conditional_iou": 0.0013736333824937543,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "5185b873b304ffe91fc965b3026e23ae39d4fba407ef0fc6362f8392c0c08c38"
+    },
+    {
+      "replicate": 74,
+      "heldout": {
+        "all_source_iou": 0.003987298735504451,
+        "conditional_iou": 0.004032701918226281,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011599333905004571,
+        "conditional_iou": 0.011655004763696164,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012725385560798754,
+        "conditional_iou": 0.001287028892624714,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "37b83fb7de959a13ade2094ff88aa9f6ad78134d06399a638b43668f7ad4ef10"
+    },
+    {
+      "replicate": 75,
+      "heldout": {
+        "all_source_iou": 0.003978121700634546,
+        "conditional_iou": 0.00402342038489296,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01156971804808784,
+        "conditional_iou": 0.011625246765842812,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012427835501262136,
+        "conditional_iou": 0.0012569350678210437,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "d83b471d71a5c2107fed5a65eae6cb38ef7f7d472fbeda29573025a851f322a0"
+    },
+    {
+      "replicate": 76,
+      "heldout": {
+        "all_source_iou": 0.0038818365071688426,
+        "conditional_iou": 0.003926038796468583,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011575963543195749,
+        "conditional_iou": 0.011631522236126748,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013106059416586578,
+        "conditional_iou": 0.0013255297497284126,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "dbd7535a2e2c537639030a788695c385fc7572be0adcfe2e7982482fca7be228"
+    },
+    {
+      "replicate": 77,
+      "heldout": {
+        "all_source_iou": 0.004059624289031002,
+        "conditional_iou": 0.004105851039421083,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011490863235205654,
+        "conditional_iou": 0.011546013490267761,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012050758082312117,
+        "conditional_iou": 0.0012187979496467974,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "04569415a18e3c951b0b00d2ab4e69980b1d47053f781ab59740e58a8d144754"
+    },
+    {
+      "replicate": 78,
+      "heldout": {
+        "all_source_iou": 0.003961632055613806,
+        "conditional_iou": 0.004006742973061765,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011524537188541226,
+        "conditional_iou": 0.011579849061323201,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013471080687288764,
+        "conditional_iou": 0.0013624475247987038,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "2164173081fa162abacb0107e0b4edd3915bdd9030c6ee3a710f4adfb2078ba1"
+    },
+    {
+      "replicate": 79,
+      "heldout": {
+        "all_source_iou": 0.003919081657685714,
+        "conditional_iou": 0.0039637080557584844,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011597288835516594,
+        "conditional_iou": 0.011652949878922635,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012999200235526414,
+        "conditional_iou": 0.0013147221515767056,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "ffe17daf4e5ea3c6183542078ead7e3386636ee786ed087d64d84c06cab7de4c"
+    },
+    {
+      "replicate": 80,
+      "heldout": {
+        "all_source_iou": 0.003931681237184796,
+        "conditional_iou": 0.003976451106075322,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011547079650797137,
+        "conditional_iou": 0.011602499715846109,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012565090999518316,
+        "conditional_iou": 0.0012708169098354413,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "8a6a70697eee1c110b43c426117c88dab481420409b8e98df2edf72c89378a7f"
+    },
+    {
+      "replicate": 81,
+      "heldout": {
+        "all_source_iou": 0.0039079491107284,
+        "conditional_iou": 0.0039524487430138075,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011532544225122152,
+        "conditional_iou": 0.011587894527576529,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001189157069493537,
+        "conditional_iou": 0.0012026979449815986,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "777b942f686f638ada7e8a6430d6ce6149e2dcb2192e78c9bc5f490d5ee6385f"
+    },
+    {
+      "replicate": 82,
+      "heldout": {
+        "all_source_iou": 0.003976757717761215,
+        "conditional_iou": 0.004022040870410954,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011542135126862287,
+        "conditional_iou": 0.01159753146073018,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013070869948111847,
+        "conditional_iou": 0.0013219707327990864,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "b5f33523da7fbaf3329ef1784fced3a0f124bf15ec136fefcd629eeaf047dee7"
+    },
+    {
+      "replicate": 83,
+      "heldout": {
+        "all_source_iou": 0.004023274610945423,
+        "conditional_iou": 0.0040690874492648335,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011529943230678371,
+        "conditional_iou": 0.011585281049692293,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001350882774438495,
+        "conditional_iou": 0.0013662652129042812,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "2e21100e36e7ab20189873e379ff52bfe450324678be0c93fbed79c0021465f4"
+    },
+    {
+      "replicate": 84,
+      "heldout": {
+        "all_source_iou": 0.004018234228709108,
+        "conditional_iou": 0.00406398967243362,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01161821753615782,
+        "conditional_iou": 0.011673979026602074,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012891942414506943,
+        "conditional_iou": 0.0013038742354996257,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "2d6cc332d5beea515a791a0d626d07ad27a0153f339e85e90755ac0fe524759a"
+    },
+    {
+      "replicate": 85,
+      "heldout": {
+        "all_source_iou": 0.004077652404443757,
+        "conditional_iou": 0.004124084440134118,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011581716335809608,
+        "conditional_iou": 0.011637302639197149,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013757459778322254,
+        "conditional_iou": 0.0013914115324228917,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "322f0f240d26ed36f3f211988475e638f1bc8bff99e13db3f72519dd815f8fff"
+    },
+    {
+      "replicate": 86,
+      "heldout": {
+        "all_source_iou": 0.004040306736241997,
+        "conditional_iou": 0.004086313518569188,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011552996639404432,
+        "conditional_iou": 0.011608445102966571,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012549760547659753,
+        "conditional_iou": 0.0012692664079363284,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "0fe2f88da6fe5a29fdf56e77854fcf70fd4517bc1b3a349787dc90343d43bfcf"
+    },
+    {
+      "replicate": 87,
+      "heldout": {
+        "all_source_iou": 0.0040931614415548176,
+        "conditional_iou": 0.0041397700779195945,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011577624681223352,
+        "conditional_iou": 0.011633191346765638,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012503632269158101,
+        "conditional_iou": 0.0012646010540329031,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "b2d078fe25153f40d7446748a9f07dd4b89d7d90dd633c6e4b57e81cc91a5926"
+    },
+    {
+      "replicate": 88,
+      "heldout": {
+        "all_source_iou": 0.0038954871622953724,
+        "conditional_iou": 0.003939844890961486,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01152763275327915,
+        "conditional_iou": 0.011582959483185553,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013598458770406972,
+        "conditional_iou": 0.0013753303779332532,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "3ac54e93565e23485008edf1682b9d542d68933602eaecb69993c7617ce4ff5a"
+    },
+    {
+      "replicate": 89,
+      "heldout": {
+        "all_source_iou": 0.004079137780713351,
+        "conditional_iou": 0.004125586730313265,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011587845597435175,
+        "conditional_iou": 0.011643461318137592,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013458597952732993,
+        "conditional_iou": 0.0013611850373121373,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "788f224b0ed8a8c0537bdf27968d09f974a9635890c2dda78523f808ede14116"
+    },
+    {
+      "replicate": 90,
+      "heldout": {
+        "all_source_iou": 0.0040778148074287,
+        "conditional_iou": 0.004124248692394194,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011598478440553247,
+        "conditional_iou": 0.011654145193453853,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013517711833828776,
+        "conditional_iou": 0.0013671637381194297,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "8cc5674d9364bed5ee01d2878f021ce400ff5a5b3425bbaa16e4d669c4e9d2c9"
+    },
+    {
+      "replicate": 91,
+      "heldout": {
+        "all_source_iou": 0.003948055416670861,
+        "conditional_iou": 0.0039930117375712405,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011603446858842972,
+        "conditional_iou": 0.011659137457605316,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001284587219215433,
+        "conditional_iou": 0.0012992147533193673,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "d9a9ebbd65cb2a304db77e572cae6acda66629145af38c629b446191baa987d6"
+    },
+    {
+      "replicate": 92,
+      "heldout": {
+        "all_source_iou": 0.004116624029935391,
+        "conditional_iou": 0.004163499833687925,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01158536500988497,
+        "conditional_iou": 0.011640968825038317,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012454008484955959,
+        "conditional_iou": 0.0012595821692435668,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "9642a7b37514d45c91edc992e0c7bbc147568416606a0232a5b2d20d14ded5dc"
+    },
+    {
+      "replicate": 93,
+      "heldout": {
+        "all_source_iou": 0.004015998172055842,
+        "conditional_iou": 0.004061728153908661,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011637315577088674,
+        "conditional_iou": 0.011693168728342649,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012174804641898042,
+        "conditional_iou": 0.0012313438568379788,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "f9263ca8addce4fb58e8a2bed83de738976c5ab6f33b1d8b14d58350841134f6"
+    },
+    {
+      "replicate": 94,
+      "heldout": {
+        "all_source_iou": 0.00402141087853195,
+        "conditional_iou": 0.004067202494618233,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011586713387245635,
+        "conditional_iou": 0.01164232367391934,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001305192418982449,
+        "conditional_iou": 0.0013200545835247077,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "b1103113ce0b9e01156b015477878faa3b1a57045824d943a3a3f8e17030c598"
+    },
+    {
+      "replicate": 95,
+      "heldout": {
+        "all_source_iou": 0.0038179503923267953,
+        "conditional_iou": 0.003861425213448711,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011544324414471709,
+        "conditional_iou": 0.011599731255798232,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012532666783507812,
+        "conditional_iou": 0.0012675375669324823,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "bc773147d456113c604e536c14d40fd766f7452a193585e077aa5d310d3b3aef"
+    },
+    {
+      "replicate": 96,
+      "heldout": {
+        "all_source_iou": 0.00399463832488786,
+        "conditional_iou": 0.004040125083167977,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.01161363629887909,
+        "conditional_iou": 0.01166937580173205,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.001354900702697765,
+        "conditional_iou": 0.001370328893123216,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "8de640e6af639ef9a445dd8cbf16b0da7e73a5d8c17997e7f58bdcc5a4cc676d"
+    },
+    {
+      "replicate": 97,
+      "heldout": {
+        "all_source_iou": 0.004004959915514755,
+        "conditional_iou": 0.004050564205260734,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011541900069623684,
+        "conditional_iou": 0.011597295275337288,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0013826943998989387,
+        "conditional_iou": 0.0013984390758440984,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "2378506335da7a9c9fa904210f21cdfcb94c2f086d9e8c2c45fb412c24bd1b79"
+    },
+    {
+      "replicate": 98,
+      "heldout": {
+        "all_source_iou": 0.0038947258977017726,
+        "conditional_iou": 0.003939074957883848,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "discovery": {
+        "all_source_iou": 0.011538885849573018,
+        "conditional_iou": 0.011594266588575009,
+        "eligible_mass": 0.9952234375,
+        "n_matched": 2636
+      },
+      "random_sibling_heldout": {
+        "all_source_iou": 0.0012857004977587956,
+        "conditional_iou": 0.0013003407087130183,
+        "eligible_mass": 0.98874125,
+        "n_matched": 2636
+      },
+      "eligible_candidates": 2636,
+      "mapping_sha256": "9553a1837497276cc5f6e4e3d05483ab92735881620ae0a20ce597e235fbeec9"
+    }
+  ],
+  "scope": "Occupancy-conditioned Monte Carlo reference; finite mixing, token dependence and geometry prevent an exact inferential p-value.",
+  "summary": {
+    "observed": 0.40602353150550713,
+    "null_mean": 0.003973457994090792,
+    "null_sd": 7.204862687212147e-05,
+    "null_min": 0.0037215269486522364,
+    "null_max": 0.004116624029935391,
+    "null_quantiles": [
+      0.003823708293124648,
+      0.003978121700634546,
+      0.004102405398196387
+    ],
+    "excess_over_null_mean": 0.40205007351141636,
+    "exceedances": 0,
+    "monte_carlo_tail_reference": 0.01,
+    "warning": "Tail reference is simulation resolution under an approximate fixed-margin null, not a document-level significance claim."
+  },
+  "wall_seconds": 169.8407280445099
+}

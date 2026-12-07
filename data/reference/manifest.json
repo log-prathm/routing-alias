@@ -1,0 +1,108 @@
+{
+  "files": {
+    "historical_repaired_crossfit.json": {
+      "packaged_sha256": "8d9e5d5f7f6e765f418b3824db215f704afbf639e4d22f978408e14a16e2424f",
+      "original_sha256": "8d9e5d5f7f6e765f418b3824db215f704afbf639e4d22f978408e14a16e2424f"
+    },
+    "full_decoder_summary.json": {
+      "packaged_sha256": "876336ba8b4c452bb82b7e3a3988c76e15cc5ff186cae238b50837b5e13fef03",
+      "original_sha256": "0e0bf5e12d22793ff29615f26b5ce8ab0cc3f2834bff5b417679e63df53725f3"
+    },
+    "real_pilot/results.json": {
+      "packaged_sha256": "5fb9ab339cfcb543d8451f3262a3fe2521b6d3f5c09f156dc773057efc7d4a87",
+      "original_sha256": "b597d664bfd6895eee4b19ab7d921f82ccdb19215ce3456d7c9e61eadc41bd25"
+    },
+    "real_followup_matched_threads/results.json": {
+      "packaged_sha256": "f1dc03a9a312a2fd8a6507f085fd83e394c1769cf24e5cf6d6751b967c3f8c2e",
+      "original_sha256": "edaf848409193b3ddcfc2b45342988728ec674b718ef5ea16725c73d0cdf4a3b"
+    },
+    "real_width3072/results.json": {
+      "packaged_sha256": "865458865d008de3acbe1671c19ad2184c949fa2b5f9947f0f2c5014644e964f",
+      "original_sha256": "6272538057085222e3ad5e5448401f58d4d540c98cefc1fa775dd12160e030ef"
+    },
+    "synthetic/results.json": {
+      "packaged_sha256": "26c0962cbaf414c07e055849aeeb05a8dc285971b658d55a0ba36e454307b1a8",
+      "original_sha256": "26c0962cbaf414c07e055849aeeb05a8dc285971b658d55a0ba36e454307b1a8"
+    },
+    "fresh_layer6/results.json": {
+      "packaged_sha256": "52b133a8a92ce2bece36eb23aff559c10f12dfa753f182483cfa16bb8401603a",
+      "original_sha256": "52b133a8a92ce2bece36eb23aff559c10f12dfa753f182483cfa16bb8401603a"
+    },
+    "fresh_layer8/results.json": {
+      "packaged_sha256": "e8fef0d480cd7e16c7dc7a38e43b0be23b56285452130a701e786d34c57131a6",
+      "original_sha256": "e8fef0d480cd7e16c7dc7a38e43b0be23b56285452130a701e786d34c57131a6"
+    },
+    "matched_updates/results.json": {
+      "packaged_sha256": "b9aa74690906d57aa16ba1327c6746b0aa494dcf599db4a79431c661fe8cfbd6",
+      "original_sha256": "e248e97adc5a4753d8aeec867bd08eb152ce98c22ede63d29d1a0f68cc96f9fd"
+    },
+    "null_all_seed0/results.json": {
+      "packaged_sha256": "ebd7ded94db41ba0b4eabeacb7135e1be5545ae3315733345c3b9169e1384f54",
+      "original_sha256": "3e5947eae1384ba94f2455745902cea433f2983a7c991dac386913a1acdfc302"
+    },
+    "null_all_seed1/results.json": {
+      "packaged_sha256": "d9decb50a26c5c5d079a4a9df42b7b303f707ab889660b7288056fa3dad2f0cb",
+      "original_sha256": "1a25161c072f84f098bc513d2d911b5eaf23737d5126126a4cf18023d2b7ea19"
+    },
+    "null_all_seed2/results.json": {
+      "packaged_sha256": "c211992ed8438734f0f0446bb513b8f02da895a49ae62d8ccb82c3ac9e46089c",
+      "original_sha256": "5ac1ad861814fa9f72e0dcdef29687b4e7707681fbdfa043983a02ce8d09ee49"
+    },
+    "null_winner_seed0/results.json": {
+      "packaged_sha256": "62dab577206451c85398586356a8166941d345c4c62b5ce03f53940e687cbdde",
+      "original_sha256": "afae7a9aa1a9eb59da09fe491e6c366357558c3e32e660b7d623eed5e6bc2c68"
+    },
+    "null_winner_seed1/results.json": {
+      "packaged_sha256": "b8d2f9be4ef9d33f1c0c62b90a5d95e2c91f89704a9d115fa8a9089e17332b89",
+      "original_sha256": "b8ffab5b722e379026e541ea0545c3ba408a68dbbddcbee391e146cdcc7b4a9f"
+    },
+    "null_winner_seed2/results.json": {
+      "packaged_sha256": "18eb7ed5c11cd706a7199c9e400e12a61d21741b9898d2d64f31833e27b6a8d9",
+      "original_sha256": "c9ec6fe084ad8b1a502b3a18fa46dea4ee64ad698e5b8f754a77e38f3a53a3db"
+    },
+    "cross_model/gpt2_layer6/results.json": {
+      "packaged_sha256": "de16e6d0b0e1d2e368eb392f8554c885776d7b53281826c48f0a648063d518dd",
+      "original_sha256": "4e49915b225c38e5c69435cc7c020d520a3dfa98857097a1b472401fd3f608ae"
+    },
+    "cross_model/gpt2_layer6/evaluated.json": {
+      "packaged_sha256": "4508050fc960728a568830609adb0351015ce7ddd430678f2f150e95b937ea62",
+      "original_sha256": "4508050fc960728a568830609adb0351015ce7ddd430678f2f150e95b937ea62"
+    },
+    "cross_model/gpt2_layer8/results.json": {
+      "packaged_sha256": "c474e4643934669745acfa8e35c2a60c302c566eab6b234890c6660bebc763fd",
+      "original_sha256": "1b8ee7f98157424091e2b733eb2dbcf57ac734041500a126a6b088941f21db70"
+    },
+    "cross_model/gpt2_layer8/evaluated.json": {
+      "packaged_sha256": "4d26b79b6c3bde9b8bb134d6ded3ba78cd76614d7dc76e365e40632e046747d3",
+      "original_sha256": "4d26b79b6c3bde9b8bb134d6ded3ba78cd76614d7dc76e365e40632e046747d3"
+    },
+    "cross_model/qwen_layer13/results.json": {
+      "packaged_sha256": "4527ff5324554a413d27246bc3f15e55ad42cd272e03fb9029a323e71c1fc86f",
+      "original_sha256": "327dae1020a0e38ae65e5dad34921889655e193b9f0a5b57f4039500cb1e78c0"
+    },
+    "cross_model/qwen_layer13/evaluated.json": {
+      "packaged_sha256": "0a4d045d1373021d54e4ed32bf8b5506b7e325a622aa3e5fe563ef7f8d9efafa",
+      "original_sha256": "0a4d045d1373021d54e4ed32bf8b5506b7e325a622aa3e5fe563ef7f8d9efafa"
+    },
+    "cross_model/qwen_layer17/results.json": {
+      "packaged_sha256": "2e85771754211e95c816cd9604b50862aa64fe42d79e99a861459e03b9931d8b",
+      "original_sha256": "64529a62a8a819e8656f687c8cc665ccd3f79bacf58982a3881c42c1abd13e71"
+    },
+    "cross_model/qwen_layer17/evaluated.json": {
+      "packaged_sha256": "01e6a2063595d7d089e57f3575fda863590762dccdf264d3abd526c94337ab69",
+      "original_sha256": "01e6a2063595d7d089e57f3575fda863590762dccdf264d3abd526c94337ab69"
+    },
+    "historical_sibling_ties.json": {
+      "packaged_sha256": "8999e371aee125f21659e239cea4c460e28c439fdb389d4d8aeb4006b7cb602b",
+      "original_sha256": "a589f4226c852a66f452cf85d74b741c851643a9ae3249012e0c9854ec2e26d4"
+    },
+    "shuffled_document_audit.json": {
+      "packaged_sha256": "4dd5c6fb410e7ca66f3ed8392756489e9f2a942bcbc7fd80c532e69b91982a73",
+      "original_sha256": "a589f4226c852a66f452cf85d74b741c851643a9ae3249012e0c9854ec2e26d4"
+    },
+    "historical_precision.json": {
+      "packaged_sha256": "9b4c7284f44dacb6e64029c53cf0e1d6a10cae373318c70c55a933a155b14d77",
+      "original_sha256": "9b4c7284f44dacb6e64029c53cf0e1d6a10cae373318c70c55a933a155b14d77"
+    }
+  }
+}

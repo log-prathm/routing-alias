@@ -1,0 +1,10 @@
+/.venv/
+/work/
+/outputs/
+/outputs-pdf/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Archived route incidence is a fixed input to the historical null.
+!/data/inputs/historical_routes/*.npz
